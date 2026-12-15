@@ -1,0 +1,14 @@
+(footprint "TestPad_1.6x2.6mm" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (attr smd board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "TP**" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp 322cbb9b-bd33-49e3-afdd-2bc78da18f6d)
+  )
+  (fp_text value "TestPad_1.6x2.6mm" (at 0 0) (layer "F.Fab") hide
+      (effects (font (size 1.27 1.27) (thickness 0.15)))
+    (tstamp d60832bc-7e24-4715-9318-48f30a61f2fd)
+  )
+  (pad "1" smd rect (at 0 0) (size 1.6 2.6) (layers "F.Cu" "F.Mask")
+    (thermal_bridge_angle 45) (tstamp 30e1466f-57b8-4827-b474-cadb3785a71a))
+)

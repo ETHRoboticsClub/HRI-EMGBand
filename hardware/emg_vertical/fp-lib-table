@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "DF40new") (type "KiCad") (uri "${KIPRJMOD}/libs 2/DF40.pretty") (options "") (descr "") (disabled))
+	(lib (name "DF40") (type "KiCad") (uri "${KIPRJMOD}/libs/DF40.pretty") (options "") (descr ""))
+	(lib (name "emg_flex") (type "KiCad") (uri "${KIPRJMOD}/emg_flex.pretty") (options "") (descr ""))
+)
