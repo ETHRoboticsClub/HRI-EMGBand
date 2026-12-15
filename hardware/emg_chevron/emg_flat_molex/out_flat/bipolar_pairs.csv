@@ -1,0 +1,17 @@
+bipolar_ch,island,plus,minus,J1_plus,J1_minus,spacing
+1,1,B1_P,B1_N,13,11,20 mm along the arm
+2,1,B8_P,B8_N,41,39,20 mm along the arm
+3,2,B2_P,B2_N,17,15,20 mm along the arm
+4,2,B7_P,B7_N,37,35,20 mm along the arm
+5,3,B3_P,B3_N,21,19,20 mm along the arm
+6,3,B6_P,B6_N,33,31,20 mm along the arm
+7,4,B4_P,B4_N,25,23,20 mm along the arm
+8,4,B5_P,B5_N,29,27,20 mm along the arm
+9,6,A5_P,A5_N,26,24,20 mm along the arm
+10,6,A1_P,A1_N,42,40,20 mm along the arm
+11,7,A6_P,A6_N,22,20,20 mm along the arm
+12,7,A2_P,A2_N,38,36,20 mm along the arm
+13,8,A7_P,A7_N,18,16,20 mm along the arm
+14,8,A3_P,A3_N,34,32,20 mm along the arm
+15,9,A8_P,A8_N,14,12,20 mm along the arm
+16,9,A4_P,A4_N,30,28,20 mm along the arm

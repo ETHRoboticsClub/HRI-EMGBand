@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "emg-array") (type "KiCad") (uri "/Users/isabellamueller-vogt/Documents/KiCad/emg-array.pretty") (options "") (descr ""))
+)

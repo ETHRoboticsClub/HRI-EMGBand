@@ -1,0 +1,37 @@
+island,electrode (top to bottom),ring,schematic label,goes to
+1,1st from top,1,B1_P,J1 pin 13
+1,2nd from top,3,B8_P,J1 pin 41
+1,3rd from top,2,B1_N,J1 pin 11
+1,bottom,4,B8_N,J1 pin 39
+2,1st from top,1,B2_P,J1 pin 17
+2,2nd from top,3,B7_P,J1 pin 37
+2,3rd from top,2,B2_N,J1 pin 15
+2,bottom,4,B7_N,J1 pin 35
+3,1st from top,1,B3_P,J1 pin 21
+3,2nd from top,3,B6_P,J1 pin 33
+3,3rd from top,2,B3_N,J1 pin 19
+3,bottom,4,B6_N,J1 pin 31
+4,1st from top,1,B4_P,J1 pin 25
+4,2nd from top,3,B5_P,J1 pin 29
+4,3rd from top,2,B4_N,J1 pin 23
+4,bottom,4,B5_N,J1 pin 27
+5,1st from top,-,BIAS,JP1 pad 2
+5,2nd from top,-,BIAS,JP1 pad 2
+5,3rd from top,-,BIAS,JP1 pad 2
+5,bottom,-,BIAS,JP1 pad 2
+6,1st from top,1,A5_P,J1 pin 26
+6,2nd from top,3,A1_P,J1 pin 42
+6,3rd from top,2,A5_N,J1 pin 24
+6,bottom,4,A1_N,J1 pin 40
+7,1st from top,1,A6_P,J1 pin 22
+7,2nd from top,3,A2_P,J1 pin 38
+7,3rd from top,2,A6_N,J1 pin 20
+7,bottom,4,A2_N,J1 pin 36
+8,1st from top,1,A7_P,J1 pin 18
+8,2nd from top,3,A3_P,J1 pin 34
+8,3rd from top,2,A7_N,J1 pin 16
+8,bottom,4,A3_N,J1 pin 32
+9,1st from top,1,A8_P,J1 pin 14
+9,2nd from top,3,A4_P,J1 pin 30
+9,3rd from top,2,A8_N,J1 pin 12
+9,bottom,4,A4_N,J1 pin 28
